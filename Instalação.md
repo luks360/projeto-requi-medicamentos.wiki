@@ -2,34 +2,34 @@
 
 Para este sistema funcionar corretamente, foram preciso instalar as seguintes dependências:  
 
-### Next
+* Next
 Pode ser instalado pelo seguinte comando:
 `npm i next`
 
-### React
+* React
 Pode ser instalado pelo seguinte comando:
 `npm i react`
 
-### React-dom
+* React-dom
 Pode ser instalado pelo seguinte comando:
 `npm i react-dom`
 
-### Axios:
+* Axios:
 Pode ser instalado pelo seguinte comando:
 `npm i axios`
 
-### Dotenv
+* Dotenv
 Pode ser instalado pelo seguinte comando:
 `npm i dotenv`
 
-### Node
+* Node
 Pode ser instalado pelo seguinte comando: 
 `npm i node`
 
-### Notiflix
+* Notiflix
 Pode ser instalado pelo seguinte comando:
 `npm i notiflix`
 
-### Styled-components
+* Styled-components
 Pode ser instalado pelo seguinte comando:
 `npm i styled-components`
