@@ -1,5 +1,3 @@
-# Funcionalidades
-
 O sistema contém varias ações que o usuário pode fazer enquanto logado, essas funcionalidades são:
 
 1. Criar solicitações de medicamentos;
