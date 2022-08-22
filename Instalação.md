@@ -1,5 +1,3 @@
-# Instalação
-
 Para este sistema funcionar corretamente, foram preciso instalar as seguintes dependências:  
 
 * Next
